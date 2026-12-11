@@ -1,0 +1,18 @@
+{
+  "name": "SnapChef AI — Fridge-to-Meal Planner",
+  "short_name": "SnapChef AI",
+  "description": "Zero-friction AI fridge scanner that turns your ingredients into macro-balanced recipes and a 1-tap grocery list.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF9F6",
+  "theme_color": "#2D6A4F",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
